@@ -1,5 +1,5 @@
-this my first git repo
+<p>this my first git repo
 <br>
 lets try this in terminal
-terminal is not workin
+terminal is not working</p>
 
